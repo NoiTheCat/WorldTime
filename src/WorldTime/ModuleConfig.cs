@@ -38,4 +38,6 @@ public class ModuleConfig : ModuleConfigBase
         => loc => StringProviders.Responses.Get(loc, "errGeneric");
 
     public override DbContext? StartupMigrationsDbContext => BotDatabaseContext.New();
+
+    public override int BackgroundServiceInterval => 5 * 60 * 1000;
 }

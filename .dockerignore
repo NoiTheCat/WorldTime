@@ -1,8 +1,5 @@
 .git
-.gitignore
-**/bin
-**/obj
 .vscode
-scripts
-schema
+.gitmodules
 .forgejo
+docs
